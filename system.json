@@ -1,0 +1,8 @@
+{
+  "system": "learning-lms",
+  "role": "core",
+  "related": [
+    "module-learning-lms-api",
+    "utility-learning-lms-cli"
+  ]
+}
